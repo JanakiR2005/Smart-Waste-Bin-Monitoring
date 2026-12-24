@@ -50,7 +50,7 @@ This was a team project at VIT Chennai. We planned, integrated and tested the sy
 
 | Member | Main focus |
 |---|---|
-| **R Janaki** | Software: ESP32 firmware for sensor reading, automatic lid control, bin-full and gas locking, keypad PIN entry, LCD messages and Telegram alerts over Wi-Fi |
+| **Janaki R** | Software: ESP32 firmware for sensor reading, automatic lid control, bin-full and gas locking, keypad PIN entry, LCD messages and Telegram alerts over Wi-Fi |
 | **G R Shivaranjani** | Hardware: circuit connections and assembly, with V Shreya |
 | **V Shreya** | Hardware: circuit connections and assembly, with G R Shivaranjani |
 
