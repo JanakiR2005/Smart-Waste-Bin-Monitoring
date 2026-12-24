@@ -44,6 +44,16 @@ The Smart Waste Bin operates through a continuous sensing–processing–respons
 
 The system ensures hygienic operation, intelligent monitoring, and real-time response using an embedded hardware architecture.
 
+## Team and Contributions
+
+This was a team project at VIT Chennai. We planned, integrated and tested the system together, with each member focusing on one area:
+
+| Member | Main focus |
+|---|---|
+| **R Janaki** | Software: ESP32 firmware for sensor reading, automatic lid control, bin-full and gas locking, keypad PIN entry, LCD messages and Telegram alerts over Wi-Fi |
+| **G R Shivaranjani** | Hardware: circuit connections and assembly, with V Shreya |
+| **V Shreya** | Hardware: circuit connections and assembly, with G R Shivaranjani |
+
 
 
 
